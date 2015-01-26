@@ -1,4 +1,4 @@
-### Despite the fact that this is suppose to be designed for a good UX, what about the VAST number of older ppl who use remotes for their television? You think they're gonna A.) Know how to use a smart phone B.) even own a smart phone? Lemme go ahead and answer that for you, no..... How is that good UX?
+#### Despite the fact that this is suppose to be designed for a good UX, what about the VAST number of older ppl who use remotes for their television? You think they're gonna A.) Know how to use a smart phone B.) even own a smart phone? Lemme go ahead and answer that for you, no..... How is that good UX?
 ## Features
 List features, then begin to prioritize and rank in usage and importance. 
 
