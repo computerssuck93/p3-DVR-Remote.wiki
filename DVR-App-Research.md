@@ -1,12 +1,12 @@
 ## Features
 List features, then begin to prioritize and rank in usage and importance. 
 
-* Power on/off
-* Volume up/down
-* Chan
-* Record shows
-* Playback controls: pause, rewind, fast forward, stop
-* Navigate on screen menu
+Standard Controls: Power, Volume +/-, Channel +/-
+Playback Controls: Play, Pause, Record, Fast Forward, Rewind, Mute, etc.
+DVR Shows (time shifting): View and play recorded shows
+Program Browsing: View current & future shows
+
+Ummm... are we making an app to watch ur DVR on, or a remote.......... like the project is titled........... Because the two are cosmically far apart from each other....
 
 ## Problems
 
