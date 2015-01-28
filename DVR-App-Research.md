@@ -22,5 +22,10 @@ Ummm... are we making an app to watch ur DVR on, or a remote.......... like the 
 * Create consistent User Interface (UI)
 * Remove unused buttons
 
-
-### Despite the fact that this is suppose to be designed for a good UX, what about the VAST number of older ppl who use remotes for their television? You think they're gonna A.) Know how to use a smart phone B.) even own a smart phone? Lemme go ahead and answer that for you, no..... How is that good UX?
+![](https://github.com/computerssuck93/p3-DVR-Remote/blob/master/Remotes/Comcast%20Remote.jpg)
+![](https://github.com/computerssuck93/p3-DVR-Remote/blob/master/Remotes/DirecTV%20Remotes.jpg)
+![](https://github.com/computerssuck93/p3-DVR-Remote/blob/master/Remotes/SA8000%20(Adelphia).png)
+![](https://github.com/computerssuck93/p3-DVR-Remote/blob/master/Remotes/Synergy%20V%20RT-U64CD-35F.JPG)
+![](https://github.com/computerssuck93/p3-DVR-Remote/blob/master/Remotes/UR5U-8800L.png)
+![](https://github.com/computerssuck93/p3-DVR-Remote/blob/master/Remotes/UR5U-MDVR.jpg)
+![](https://github.com/computerssuck93/p3-DVR-Remote/blob/master/Remotes/URC_UR5U8790L.png)
